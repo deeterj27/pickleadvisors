@@ -1,5 +1,14 @@
 [
   {
+    "title": "David is selling sweatpants. lululemon is getting out of shoes.",
+    "url": "https://www.deetseatsmedia.com/p/david-is-selling-sweatpants-lululemon",
+    "date": "2026-12-14",
+    "image": "/pickle-assets/newsletter-2884842eb1aa02ff.webp",
+    "width": 1000,
+    "height": 1244,
+    "alt": "David is selling sweatpants. lululemon is getting out of shoes. — newsletter cover"
+  },
+  {
     "title": "Paris Hilton’s wellness hotel bet, Ro’s $2B financing deal, and Willie Nelson’s next move",
     "url": "https://www.deetseatsmedia.com/p/paris-hiltons-wellness-hotel-bet",
     "date": "2026-12-11",
@@ -16,14 +25,5 @@
     "width": 1000,
     "height": 876,
     "alt": "PepsiCo splits the trucks, Citizens of Soil raises £3M, and noosa goes after lunchboxes — newsletter cover"
-  },
-  {
-    "title": "Liquid I.V. goes pre-workout, Beach House buys into sunscreen, and Sour Patch Kids get crunchy",
-    "url": "https://www.deetseatsmedia.com/p/liquid-iv-goes-pre-workout-beach",
-    "date": "2026-12-10",
-    "image": "/pickle-assets/newsletter-d29b2c1112fde78e.webp",
-    "width": 1000,
-    "height": 563,
-    "alt": "Liquid I.V. goes pre-workout, Beach House buys into sunscreen, and Sour Patch Kids get crunchy — newsletter cover"
   }
 ]
